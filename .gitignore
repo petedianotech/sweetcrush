@@ -1,0 +1,114 @@
+# Flutter/Dart Build files
+*.apk
+*.aar
+*.dill
+*.so
+*.zip
+*.tar.gz
+*.rar
+
+# Flutter
+/.dart_tool
+/.flutter-plugins
+/.flutter-plugins-dependencies
+/.packages
+/.pub-cache
+/.pub
+build/
+coverage/
+lib/generated_plugin_registrant.dart
+
+# Exceptions to above rules
+!/packages/flutter_tools/test/data/dart_dependencies_test/**/.packages
+
+# Flutter Web
+web/
+!web/lib
+
+# Symbolication related
+app.*.symbols
+
+# Obfuscation related
+app.*.map.json
+
+# Android Studio will place build artifacts here
+android/app/debug
+android/app/release
+android/app/outputs
+
+# Java class files
+*.class
+
+# Generated files
+android/app/debug/
+android/app/release/
+android/gradle.properties
+
+# Local Gradle configuration
+android/local.properties
+android/key.properties
+android/.gradle/
+android/.idea/
+android/gradle/wrapper/gradle-wrapper.jar
+
+# iOS/macOS build artifacts
+ios/Flutter/Generated.xcconfig
+ios/Flutter/Flutter.podspec
+ios/Flutter/flutter_export_environment.sh
+ios/Flutter/ephemeral/
+ios/Pods/
+ios/podfile.lock
+macos/Flutter/Generated.xcconfig
+macos/Flutter/Flutter.podspec
+macos/Flutter/flutter_export_environment.sh
+macos/Pods/
+macos/podfile.lock
+
+# Private keystore
+.android/sweetcrush-key.jks
+*.jks
+*.keystore
+*.key
+
+# IDE
+.idea/
+.vscode/
+*.code-workspace
+*.swp
+.DS_Store
+
+# Generated code
+.g.dart
+.config.dart
+
+# Coverage
+coverage/
+.coverage
+
+# Cache
+.cache/
+.pub-cache/
+
+# Logs
+*.log
+
+# Temp/test files
+*.tmp
+test/
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Debug symbols
+*.symbols
+
+# Session/State files
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+
+# Production files to keep
+!build/app/outputs/flutter-apk/app-release.apk
+!build/app/outputs/bundle/release/app-release.aab
